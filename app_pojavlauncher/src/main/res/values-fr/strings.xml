@@ -325,9 +325,9 @@
     <string name="preference_vsync_in_zink_description">Permet au launcher d\'utiliser les API internes du système pour activer V-Sync pour Zink. Désactivez cette option si votre launcher se bloque soudainement avec Zink après une mise à jour du système.</string>
     <string name="exception_failed_to_unpack_jre17">L\'installation de JRE 17 a échoué</string>
     <string name="newdl_starting">Lecture des métadonnées du jeu …</string>
-    <string name="newdl_downloading_metadata">Téléchargement des métadonnées du jeu (%s)</string>
-    <string name="newdl_downloading_game_files">Téléchargement du jeu en cours… (%d/%d, %.2f MB/s)</string>
-    <string name="newdl_downloading_game_files_size">Téléchargement du jeu en cours… (%.2f/%.2f MB, %.2f MB/s)</string>
+    <string name="newdl_downloading_metadata"formatted="false">Téléchargement des métadonnées du jeu (%s)</string>
+    <string name="newdl_downloading_game_files"formatted="false">Téléchargement du jeu en cours… (%d/%d, %.2f MB/s)</string>
+    <string name="newdl_downloading_game_files_size"formatted="false">Téléchargement du jeu en cours… (%.2f/%.2f MB, %.2f MB/s)</string>
     <string name="cropper_title">Sélectionnez une version de Forge</string>
     <string name="cropper_lock_vertical">Verrouillage vertical</string>
     <string name="cropper_lock_horizontal">Verrouillage horizontal</string>
